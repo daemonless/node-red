@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T10:01:17Z",
+  "generated": "2026-12-17T11:37:39Z",
   "image": "node-red",
   "tags": {
     "pkg": {
-      "app_version": "5.0.10",
+      "app_version": "5.0.11",
       "arch": "amd64",
-      "generated": "2026-12-03T09:59:51Z",
+      "generated": "2026-12-17T11:27:10Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -70,7 +70,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -189,7 +189,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -210,7 +210,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -266,7 +266,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -338,7 +338,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -424,7 +424,7 @@
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
@@ -438,7 +438,7 @@
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -505,7 +505,7 @@
           {
             "name": "@babel/runtime",
             "purl": "",
-            "version": "7.29.17"
+            "version": "7.29.20"
           },
           {
             "name": "@gar/promise-retry",
@@ -530,32 +530,32 @@
           {
             "name": "@node-red/editor-api",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/editor-client",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/nodes",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/registry",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/runtime",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/util",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-rs/bcrypt",
@@ -580,7 +580,7 @@
           {
             "name": "@npmcli/config",
             "purl": "",
-            "version": "10.14.0"
+            "version": "10.14.1"
           },
           {
             "name": "@npmcli/fs",
@@ -700,7 +700,7 @@
           {
             "name": "@types/node",
             "purl": "",
-            "version": "26.6.11"
+            "version": "26.6.12"
           },
           {
             "name": "@types/readable-stream",
@@ -725,7 +725,7 @@
           {
             "name": "accepts",
             "purl": "",
-            "version": "1.3.8"
+            "version": "1.3.9"
           },
           {
             "name": "acorn",
@@ -920,12 +920,12 @@
           {
             "name": "cheerio",
             "purl": "",
-            "version": "1.0.0-rc.10"
+            "version": "1.2.0"
           },
           {
             "name": "cheerio-select",
             "purl": "",
-            "version": "1.6.0"
+            "version": "2.1.0"
           },
           {
             "name": "chownr",
@@ -1035,7 +1035,7 @@
           {
             "name": "css-select",
             "purl": "",
-            "version": "4.3.0"
+            "version": "5.2.2"
           },
           {
             "name": "css-what",
@@ -1085,7 +1085,7 @@
           {
             "name": "dom-serializer",
             "purl": "",
-            "version": "1.4.1"
+            "version": "2.0.0"
           },
           {
             "name": "domelementtype",
@@ -1095,12 +1095,12 @@
           {
             "name": "domhandler",
             "purl": "",
-            "version": "4.3.1"
+            "version": "5.0.3"
           },
           {
             "name": "domutils",
             "purl": "",
-            "version": "2.8.0"
+            "version": "3.2.2"
           },
           {
             "name": "dunder-proto",
@@ -1118,6 +1118,11 @@
             "version": "2.0.3"
           },
           {
+            "name": "encoding-sniffer",
+            "purl": "",
+            "version": "0.2.1"
+          },
+          {
             "name": "enquirer",
             "purl": "",
             "version": "2.4.1"
@@ -1125,7 +1130,7 @@
           {
             "name": "entities",
             "purl": "",
-            "version": "2.2.0"
+            "version": "4.5.0"
           },
           {
             "name": "env-paths",
@@ -1335,7 +1340,7 @@
           {
             "name": "htmlparser2",
             "purl": "",
-            "version": "6.1.0"
+            "version": "10.1.0"
           },
           {
             "name": "http-cache-semantics",
@@ -1490,17 +1495,17 @@
           {
             "name": "libnpmdiff",
             "purl": "",
-            "version": "8.1.14"
+            "version": "8.1.15"
           },
           {
             "name": "libnpmexec",
             "purl": "",
-            "version": "10.3.5"
+            "version": "10.3.6"
           },
           {
             "name": "libnpmfund",
             "purl": "",
-            "version": "7.0.28"
+            "version": "7.0.29"
           },
           {
             "name": "libnpmorg",
@@ -1685,7 +1690,7 @@
           {
             "name": "negotiator",
             "purl": "",
-            "version": "0.6.3"
+            "version": "0.6.5"
           },
           {
             "name": "node-gyp",
@@ -1695,7 +1700,7 @@
           {
             "name": "node-red",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "node-red-admin",
@@ -1720,7 +1725,7 @@
           {
             "name": "npm",
             "purl": "",
-            "version": "11.21.2"
+            "version": "11.21.3"
           },
           {
             "name": "npm-audit-report",
@@ -1830,12 +1835,17 @@
           {
             "name": "parse5",
             "purl": "",
-            "version": "6.0.1"
+            "version": "7.3.0"
           },
           {
             "name": "parse5-htmlparser2-tree-adapter",
             "purl": "",
-            "version": "6.0.1"
+            "version": "7.1.0"
+          },
+          {
+            "name": "parse5-parser-stream",
+            "purl": "",
+            "version": "7.1.2"
           },
           {
             "name": "parseurl",
@@ -1950,7 +1960,7 @@
           {
             "name": "qs",
             "purl": "",
-            "version": "6.16.2"
+            "version": "6.16.3"
           },
           {
             "name": "quick-lru",
@@ -2020,7 +2030,7 @@
           {
             "name": "sax",
             "purl": "",
-            "version": "1.6.1"
+            "version": "1.8.1"
           },
           {
             "name": "semver",
@@ -2268,6 +2278,16 @@
             "version": "4.0.0"
           },
           {
+            "name": "whatwg-encoding",
+            "purl": "",
+            "version": "3.1.1"
+          },
+          {
+            "name": "whatwg-mimetype",
+            "purl": "",
+            "version": "4.0.0"
+          },
+          {
             "name": "which",
             "purl": "",
             "version": "6.0.1"
@@ -2300,7 +2320,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "7.5.13"
+            "version": "7.5.14"
           },
           {
             "name": "xml2js",
@@ -2335,18 +2355,18 @@
         "freebsd": 69,
         "go": 0,
         "java": 0,
-        "node": 363,
+        "node": 367,
         "php": 0,
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 433
+        "total": 437
       }
     },
     "pkg-latest": {
-      "app_version": "5.0.10",
+      "app_version": "5.0.11",
       "arch": "amd64",
-      "generated": "2026-12-03T10:00:14Z",
+      "generated": "2026-12-17T11:36:46Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -2411,7 +2431,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2530,7 +2550,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2551,7 +2571,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -2607,14 +2627,14 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "corepack",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "licenses": [
@@ -2680,7 +2700,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -2745,7 +2765,7 @@
               "MIT"
             ],
             "name": "llhttp",
-            "version": "9.4.4_1"
+            "version": "9.5.0"
           },
           {
             "licenses": [
@@ -2759,28 +2779,28 @@
               "MIT"
             ],
             "name": "nbytes",
-            "version": "0.1.4"
+            "version": "0.1.5"
           },
           {
             "licenses": [
               "MIT"
             ],
             "name": "node24",
-            "version": "24.22.3"
+            "version": "24.24.0"
           },
           {
             "licenses": [
               "ART20"
             ],
             "name": "npm-node24",
-            "version": "12.2.2_1"
+            "version": "12.2.3"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
@@ -2816,14 +2836,14 @@
               "APACHE20"
             ],
             "name": "simdjson",
-            "version": "5.1.1"
+            "version": "5.4.1"
           },
           {
             "licenses": [
               "PD"
             ],
             "name": "sqlite3",
-            "version": "3.54.1_1,1"
+            "version": "3.55.0,1"
           },
           {
             "licenses": [
@@ -2838,7 +2858,7 @@
               "GPLv2"
             ],
             "name": "zstd",
-            "version": "1.5.7_3"
+            "version": "1.6.0_1"
           }
         ],
         "go": [],
@@ -2847,7 +2867,7 @@
           {
             "name": "@babel/runtime",
             "purl": "",
-            "version": "7.29.17"
+            "version": "7.29.20"
           },
           {
             "name": "@gar/promise-retry",
@@ -2872,32 +2892,32 @@
           {
             "name": "@node-red/editor-api",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/editor-client",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/nodes",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/registry",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/runtime",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-red/util",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "@node-rs/bcrypt",
@@ -2917,12 +2937,12 @@
           {
             "name": "@npmcli/arborist",
             "purl": "",
-            "version": "10.0.4"
+            "version": "10.0.5"
           },
           {
             "name": "@npmcli/config",
             "purl": "",
-            "version": "10.14.0"
+            "version": "10.14.1"
           },
           {
             "name": "@npmcli/fs",
@@ -3042,7 +3062,7 @@
           {
             "name": "@types/node",
             "purl": "",
-            "version": "26.6.11"
+            "version": "26.6.12"
           },
           {
             "name": "@types/readable-stream",
@@ -3067,7 +3087,7 @@
           {
             "name": "accepts",
             "purl": "",
-            "version": "1.3.8"
+            "version": "1.3.9"
           },
           {
             "name": "acorn",
@@ -3262,12 +3282,12 @@
           {
             "name": "cheerio",
             "purl": "",
-            "version": "1.0.0-rc.10"
+            "version": "1.2.0"
           },
           {
             "name": "cheerio-select",
             "purl": "",
-            "version": "1.6.0"
+            "version": "2.1.0"
           },
           {
             "name": "chownr",
@@ -3362,7 +3382,7 @@
           {
             "name": "corepack",
             "purl": "",
-            "version": "0.36.0"
+            "version": "0.37.0"
           },
           {
             "name": "cors",
@@ -3377,7 +3397,7 @@
           {
             "name": "css-select",
             "purl": "",
-            "version": "4.3.0"
+            "version": "5.2.2"
           },
           {
             "name": "css-what",
@@ -3427,7 +3447,7 @@
           {
             "name": "dom-serializer",
             "purl": "",
-            "version": "1.4.1"
+            "version": "2.0.0"
           },
           {
             "name": "domelementtype",
@@ -3437,12 +3457,12 @@
           {
             "name": "domhandler",
             "purl": "",
-            "version": "4.3.1"
+            "version": "5.0.3"
           },
           {
             "name": "domutils",
             "purl": "",
-            "version": "2.8.0"
+            "version": "3.2.2"
           },
           {
             "name": "dunder-proto",
@@ -3460,6 +3480,11 @@
             "version": "2.0.3"
           },
           {
+            "name": "encoding-sniffer",
+            "purl": "",
+            "version": "0.2.1"
+          },
+          {
             "name": "enquirer",
             "purl": "",
             "version": "2.4.1"
@@ -3467,7 +3492,7 @@
           {
             "name": "entities",
             "purl": "",
-            "version": "2.2.0"
+            "version": "4.5.0"
           },
           {
             "name": "env-paths",
@@ -3677,7 +3702,7 @@
           {
             "name": "htmlparser2",
             "purl": "",
-            "version": "6.1.0"
+            "version": "10.1.0"
           },
           {
             "name": "http-cache-semantics",
@@ -3832,17 +3857,17 @@
           {
             "name": "libnpmdiff",
             "purl": "",
-            "version": "8.1.14"
+            "version": "8.1.15"
           },
           {
             "name": "libnpmexec",
             "purl": "",
-            "version": "10.3.5"
+            "version": "10.3.6"
           },
           {
             "name": "libnpmfund",
             "purl": "",
-            "version": "7.0.28"
+            "version": "7.0.29"
           },
           {
             "name": "libnpmorg",
@@ -3852,7 +3877,7 @@
           {
             "name": "libnpmpack",
             "purl": "",
-            "version": "10.0.4"
+            "version": "10.0.5"
           },
           {
             "name": "libnpmpublish",
@@ -4027,7 +4052,7 @@
           {
             "name": "negotiator",
             "purl": "",
-            "version": "0.6.3"
+            "version": "0.6.5"
           },
           {
             "name": "node-gyp",
@@ -4037,7 +4062,7 @@
           {
             "name": "node-red",
             "purl": "",
-            "version": "5.0.10"
+            "version": "5.0.11"
           },
           {
             "name": "node-red-admin",
@@ -4062,7 +4087,7 @@
           {
             "name": "npm",
             "purl": "",
-            "version": "11.21.2"
+            "version": "11.21.3"
           },
           {
             "name": "npm-audit-report",
@@ -4172,12 +4197,17 @@
           {
             "name": "parse5",
             "purl": "",
-            "version": "6.0.1"
+            "version": "7.3.0"
           },
           {
             "name": "parse5-htmlparser2-tree-adapter",
             "purl": "",
-            "version": "6.0.1"
+            "version": "7.1.0"
+          },
+          {
+            "name": "parse5-parser-stream",
+            "purl": "",
+            "version": "7.1.2"
           },
           {
             "name": "parseurl",
@@ -4292,7 +4322,7 @@
           {
             "name": "qs",
             "purl": "",
-            "version": "6.16.2"
+            "version": "6.16.3"
           },
           {
             "name": "quick-lru",
@@ -4362,7 +4392,7 @@
           {
             "name": "sax",
             "purl": "",
-            "version": "1.6.1"
+            "version": "1.8.1"
           },
           {
             "name": "semver",
@@ -4610,6 +4640,16 @@
             "version": "4.0.0"
           },
           {
+            "name": "whatwg-encoding",
+            "purl": "",
+            "version": "3.1.1"
+          },
+          {
+            "name": "whatwg-mimetype",
+            "purl": "",
+            "version": "4.0.0"
+          },
+          {
             "name": "which",
             "purl": "",
             "version": "6.0.1"
@@ -4642,7 +4682,7 @@
           {
             "name": "ws",
             "purl": "",
-            "version": "7.5.13"
+            "version": "7.5.14"
           },
           {
             "name": "xml2js",
@@ -4677,12 +4717,12 @@
         "freebsd": 69,
         "go": 0,
         "java": 0,
-        "node": 363,
+        "node": 367,
         "php": 0,
         "python": 1,
         "ruby": 0,
         "rust": 0,
-        "total": 433
+        "total": 437
       }
     }
   }
