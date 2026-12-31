@@ -2,7 +2,7 @@ name: node-red
 
 x-daemonless:
   title: "Node-RED"
-  category: "Utilities"
+  category: "Automation & Comms"
   description: "Low-code programming for event-driven applications on FreeBSD."
   upstream_url: "https://github.com/node-red/node-red"
   web_url: "https://nodered.org/"
